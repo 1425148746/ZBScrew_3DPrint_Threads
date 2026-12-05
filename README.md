@@ -4,7 +4,7 @@
 
 官网：www.zibaoshi.com · [详细介绍与下载](https://www.zibaoshi.com/post/44.html)
 
-![标准螺纹塌牙 vs 45°悬垂牙型](https://www.zibaoshi.com/zb_users/upload/2026/12/zbscrew_collapse_compare.jpg)
+![标准螺纹塌牙 vs 45°悬垂牙型](images/zbscrew_collapse_compare.jpg)
 
 左边是标准螺纹打出来的样子，牙型直接塌了；右边是用这套配置文件生成的，同样摆放打出来很完整。
 
@@ -14,7 +14,7 @@ Fusion 360 自带的螺纹是给车床车出来的——牙型按刀具怎么走
 
 这套 ZBScrew 配置文件的重点不是「把螺纹画出来」，而是牙型从生成规则上就按 3D 打印的 45° 悬垂要求优化——这是能直接装进 Fusion 用的配置包，不是一张看着好看的螺纹图。
 
-![25°标准螺纹 vs 45°优化牙型](https://www.zibaoshi.com/zb_users/upload/2026/12/zbscrew_thread_compare.png)
+![25°标准螺纹 vs 45°优化牙型](images/zbscrew_thread_compare.png)
 
 左边是 Fusion 自带的标准螺纹（25° 悬垂），右边是按 3D 打印优化的牙型（45° 悬垂）——不用支撑就能打。
 
@@ -38,7 +38,7 @@ Fusion 360 自带的螺纹是给车床车出来的——牙型按刀具怎么走
 
 脚本自动识别 Fusion 装在哪，不用手动找路径。**注意：脚本和三个 XML 必须放在同一个文件夹里**，否则会报"找不到文件"。
 
-![安装后在 Fusion 螺纹下拉里看到三档](https://www.zibaoshi.com/zb_users/upload/2026/12/zbscrew_thread_menu.jpg)
+![安装后在 Fusion 螺纹下拉里看到三档](images/zbscrew_thread_menu.jpg)
 
 装好之后，在 Fusion 的螺纹规格下拉里就能看到这三档，跟自带螺纹一样直接选。
 
@@ -48,7 +48,7 @@ Fusion 360 自带的螺纹是给车床车出来的——牙型按刀具怎么走
 
 ## 打印效果
 
-![螺杆螺母竖打横打都不塌](https://www.zibaoshi.com/zb_users/upload/2026/12/zbscrew_pose_test.jpg)
+![螺杆螺母竖打横打都不塌](images/zbscrew_pose_test.jpg)
 
 螺杆和螺母竖着打、横着打都不塌，摆放不用迁就支撑方向。
 
